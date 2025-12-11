@@ -1,0 +1,51 @@
+product_id,product_name,description,category,subcategory,brand,price,cost_price,stock_quantity,supplier_name,weight_kg,dimensions
+PROD1001,Apple Smartphone,High-quality smartphone from Apple,Electronics,Smartphone,Apple,413.67,127.74,430,Apple Supplier,1.51,85x89x35 cm
+PROD1002,Samsung Smartphone,High-quality smartphone from Samsung,Electronics,Smartphone,Samsung,592.13,621.45,135,Samsung Supplier,8.43,99x10x45 cm
+PROD1003,Samsung Laptop,High-quality laptop from Samsung,Electronics,Laptop,Samsung,463.08,59.82,260,Samsung Supplier,3.22,22x56x63 cm
+PROD1004,Sony Laptop,High-quality laptop from Sony,Electronics,Laptop,Sony,71.01,768.31,233,Sony Supplier,5.13,52x95x52 cm
+PROD1005,Fitbit Tablet,High-quality tablet from Fitbit,Electronics,Tablet,Fitbit,413.43,572.99,306,Fitbit Supplier,5.67,47x84x14 cm
+PROD1006,Samsung Tablet,High-quality tablet from Samsung,Electronics,Tablet,Samsung,526.26,133.75,425,Samsung Supplier,2.85,11x30x83 cm
+PROD1007,Apple Headphones,High-quality headphones from Apple,Electronics,Headphones,Apple,295.78,172.64,440,Apple Supplier,7.22,61x97x19 cm
+PROD1008,Samsung Headphones,High-quality headphones from Samsung,Electronics,Headphones,Samsung,534.61,90.55,269,Samsung Supplier,1.81,95x42x57 cm
+PROD1009,Samsung Smart Watch,High-quality smart watch from Samsung,Electronics,Smart Watch,Samsung,490.45,740.69,493,Samsung Supplier,9.13,48x64x25 cm
+PROD1010,Sony Smart Watch,High-quality smart watch from Sony,Electronics,Smart Watch,Sony,215.0,379.0,186,Sony Supplier,2.88,22x65x35 cm
+PROD1011,H&M T-Shirt,High-quality t-shirt from H&M,Clothing,T-Shirt,H&M,11.97,198.17,114,H&M Supplier,4.77,55x48x83 cm
+PROD1012,Adidas T-Shirt,High-quality t-shirt from Adidas,Clothing,T-Shirt,Adidas,782.31,395.77,131,Adidas Supplier,2.28,35x26x37 cm
+PROD1013,Zara Jeans,High-quality jeans from Zara,Clothing,Jeans,Zara,563.08,64.47,429,Zara Supplier,7.36,12x46x74 cm
+PROD1014,Levi's Jeans,High-quality jeans from Levi's,Clothing,Jeans,Levi's,511.55,118.61,414,Levi's Supplier,3.08,22x58x53 cm
+PROD1015,Levi's Dress,High-quality dress from Levi's,Clothing,Dress,Levi's,272.68,708.37,406,Levi's Supplier,4.66,31x21x98 cm
+PROD1016,Zara Dress,High-quality dress from Zara,Clothing,Dress,Zara,429.53,46.67,457,Zara Supplier,3.8,83x22x49 cm
+PROD1017,Nike Jacket,High-quality jacket from Nike,Clothing,Jacket,Nike,695.73,27.79,111,Nike Supplier,2.85,12x31x19 cm
+PROD1018,H&M Jacket,High-quality jacket from H&M,Clothing,Jacket,H&M,915.54,705.09,2,H&M Supplier,7.48,14x29x28 cm
+PROD1019,Levi's Sneakers,High-quality sneakers from Levi's,Clothing,Sneakers,Levi's,310.06,346.36,423,Levi's Supplier,9.59,77x75x60 cm
+PROD1020,H&M Sneakers,High-quality sneakers from H&M,Clothing,Sneakers,H&M,890.06,435.93,371,H&M Supplier,3.09,77x77x69 cm
+PROD1021,IKEA Chair,High-quality chair from IKEA,Home,Chair,IKEA,262.8,356.37,388,IKEA Supplier,9.23,41x47x18 cm
+PROD1022,Wayfair Chair,High-quality chair from Wayfair,Home,Chair,Wayfair,576.92,484.12,267,Wayfair Supplier,2.33,67x24x67 cm
+PROD1023,Home Depot Table,High-quality table from Home Depot,Home,Table,Home Depot,824.75,788.35,299,Home Depot Supplier,6.11,61x68x66 cm
+PROD1024,Crate & Barrel Table,High-quality table from Crate & Barrel,Home,Table,Crate & Barrel,46.38,271.89,69,Crate & Barrel Supplier,1.36,79x47x67 cm
+PROD1025,West Elm Lamp,High-quality lamp from West Elm,Home,Lamp,West Elm,116.58,632.48,129,West Elm Supplier,6.97,67x29x97 cm
+PROD1026,Crate & Barrel Lamp,High-quality lamp from Crate & Barrel,Home,Lamp,Crate & Barrel,785.2,23.82,168,Crate & Barrel Supplier,1.98,59x48x30 cm
+PROD1027,West Elm Rug,High-quality rug from West Elm,Home,Rug,West Elm,825.15,98.46,237,West Elm Supplier,3.67,51x72x75 cm
+PROD1028,IKEA Rug,High-quality rug from IKEA,Home,Rug,IKEA,788.06,603.8,149,IKEA Supplier,3.14,17x34x67 cm
+PROD1029,West Elm Curtains,High-quality curtains from West Elm,Home,Curtains,West Elm,747.77,424.38,111,West Elm Supplier,5.68,50x54x96 cm
+PROD1030,Home Depot Curtains,High-quality curtains from Home Depot,Home,Curtains,Home Depot,990.05,443.25,167,Home Depot Supplier,1.19,25x37x35 cm
+PROD1031,Simon & Schuster Novel,High-quality novel from Simon & Schuster,Books,Novel,Simon & Schuster,540.71,194.36,42,Simon & Schuster Supplier,2.29,94x18x67 cm
+PROD1032,Random House Novel,High-quality novel from Random House,Books,Novel,Random House,398.68,326.18,0,Random House Supplier,5.25,65x87x76 cm
+PROD1033,Penguin Textbook,High-quality textbook from Penguin,Books,Textbook,Penguin,384.32,59.04,487,Penguin Supplier,7.05,19x33x92 cm
+PROD1034,Random House Textbook,High-quality textbook from Random House,Books,Textbook,Random House,934.26,100.71,487,Random House Supplier,2.49,65x93x47 cm
+PROD1035,Simon & Schuster Biography,High-quality biography from Simon & Schuster,Books,Biography,Simon & Schuster,274.87,667.32,413,Simon & Schuster Supplier,1.26,38x11x81 cm
+PROD1036,HarperCollins Biography,High-quality biography from HarperCollins,Books,Biography,HarperCollins,725.01,56.61,261,HarperCollins Supplier,6.76,92x98x48 cm
+PROD1037,Random House Cookbook,High-quality cookbook from Random House,Books,Cookbook,Random House,772.8,399.96,425,Random House Supplier,7.11,13x76x60 cm
+PROD1038,Penguin Cookbook,High-quality cookbook from Penguin,Books,Cookbook,Penguin,982.93,590.56,322,Penguin Supplier,6.94,40x73x96 cm
+PROD1039,Penguin Children's Book,High-quality children's book from Penguin,Books,Children's Book,Penguin,996.04,582.59,63,Penguin Supplier,8.42,58x42x38 cm
+PROD1040,Penguin Children's Book,High-quality children's book from Penguin,Books,Children's Book,Penguin,172.47,413.23,416,Penguin Supplier,3.55,54x48x42 cm
+PROD1041,Nike Basketball,High-quality basketball from Nike,Sports,Basketball,Nike,358.77,404.44,262,Nike Supplier,1.97,19x13x71 cm
+PROD1042,Puma Basketball,High-quality basketball from Puma,Sports,Basketball,Puma,875.07,405.26,399,Puma Supplier,2.75,77x22x28 cm
+PROD1043,Under Armour Soccer Ball,High-quality soccer ball from Under Armour,Sports,Soccer Ball,Under Armour,965.95,197.1,221,Under Armour Supplier,4.72,55x39x32 cm
+PROD1044,Under Armour Soccer Ball,High-quality soccer ball from Under Armour,Sports,Soccer Ball,Under Armour,778.58,618.69,383,Under Armour Supplier,2.61,91x92x87 cm
+PROD1045,Adidas Yoga Mat,High-quality yoga mat from Adidas,Sports,Yoga Mat,Adidas,815.41,558.29,372,Adidas Supplier,9.23,71x87x68 cm
+PROD1046,Puma Yoga Mat,High-quality yoga mat from Puma,Sports,Yoga Mat,Puma,829.71,736.69,229,Puma Supplier,3.71,28x67x77 cm
+PROD1047,Nike Dumbbells,High-quality dumbbells from Nike,Sports,Dumbbells,Nike,946.49,661.02,101,Nike Supplier,1.71,27x61x83 cm
+PROD1048,Under Armour Dumbbells,High-quality dumbbells from Under Armour,Sports,Dumbbells,Under Armour,972.63,146.11,65,Under Armour Supplier,1.04,13x88x82 cm
+PROD1049,Nike Running Shoes,High-quality running shoes from Nike,Sports,Running Shoes,Nike,78.73,137.83,28,Nike Supplier,5.89,89x19x13 cm
+PROD1050,Puma Running Shoes,High-quality running shoes from Puma,Sports,Running Shoes,Puma,390.23,164.98,353,Puma Supplier,0.18,88x78x100 cm

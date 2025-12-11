@@ -1,0 +1,101 @@
+customer_id,first_name,last_name,email,phone,address,city,state,country,postal_code
+1,Jane,Brown,jane.brown1@example.com,+1-818-861-4899,9677 Cedar St,San Jose,PA,USA,31629
+2,Emily,Garcia,emily.garcia2@example.com,+1-271-738-9604,3769 Maple St,Philadelphia,PA,USA,37437
+3,Sarah,Miller,sarah.miller3@example.com,+1-869-342-3074,9913 Maple St,Dallas,PA,USA,83354
+4,Jane,Martinez,jane.martinez4@example.com,+1-725-542-6652,9238 Maple St,New York,IL,USA,42986
+5,Robert,Brown,robert.brown5@example.com,+1-315-435-7426,353 Maple St,Chicago,NY,USA,11667
+6,William,Brown,william.brown6@example.com,+1-480-775-9036,2849 Cedar St,San Jose,CA,USA,17212
+7,James,Rodriguez,james.rodriguez7@example.com,+1-355-742-3999,1179 Pine St,Philadelphia,NY,USA,81825
+8,Robert,Miller,robert.miller8@example.com,+1-970-375-3710,786 Maple St,Dallas,IL,USA,15563
+9,Sarah,Smith,sarah.smith9@example.com,+1-998-760-6617,5715 Pine St,Phoenix,TX,USA,16813
+10,Jane,Williams,jane.williams10@example.com,+1-477-793-7491,7463 Main St,Houston,PA,USA,41497
+11,James,Brown,james.brown11@example.com,+1-643-726-6499,665 Oak St,Phoenix,PA,USA,64719
+12,Michael,Rodriguez,michael.rodriguez12@example.com,+1-844-386-6596,5565 Oak St,Houston,NY,USA,12838
+13,James,Brown,james.brown13@example.com,+1-673-909-1903,2451 Maple St,Philadelphia,IL,USA,90170
+14,John,Davis,john.davis14@example.com,+1-299-607-9090,8218 Cedar St,Houston,PA,USA,27720
+15,James,Johnson,james.johnson15@example.com,+1-543-397-1701,240 Maple St,Houston,NY,USA,24937
+16,Lisa,Williams,lisa.williams16@example.com,+1-942-757-6220,1800 Main St,San Antonio,IL,USA,92290
+17,Robert,Jones,robert.jones17@example.com,+1-310-411-5805,8602 Maple St,Chicago,NY,USA,36678
+18,Jane,Brown,jane.brown18@example.com,+1-456-715-6976,8189 Pine St,New York,TX,USA,32230
+19,Linda,Rodriguez,linda.rodriguez19@example.com,+1-620-433-1096,6665 Oak St,New York,TX,USA,50605
+20,Linda,Jones,linda.jones20@example.com,+1-919-351-1553,9351 Cedar St,Houston,PA,USA,14248
+21,Jane,Martinez,jane.martinez21@example.com,+1-464-302-9740,3358 Main St,Houston,AZ,USA,88740
+22,Sarah,Jones,sarah.jones22@example.com,+1-373-607-9881,7736 Pine St,San Antonio,CA,USA,62352
+23,David,Williams,david.williams23@example.com,+1-368-371-4263,984 Maple St,Houston,IL,USA,98596
+24,James,Martinez,james.martinez24@example.com,+1-226-627-6598,7983 Main St,San Diego,CA,USA,69784
+25,Linda,Davis,linda.davis25@example.com,+1-759-966-2616,8625 Cedar St,San Jose,AZ,USA,83250
+26,Lisa,Garcia,lisa.garcia26@example.com,+1-506-727-1494,9570 Pine St,Houston,TX,USA,86478
+27,Maria,Miller,maria.miller27@example.com,+1-720-993-9757,6606 Oak St,San Antonio,IL,USA,55996
+28,Maria,Rodriguez,maria.rodriguez28@example.com,+1-229-672-1771,8916 Pine St,Philadelphia,IL,USA,24372
+29,John,Johnson,john.johnson29@example.com,+1-521-796-7603,7204 Pine St,Dallas,IL,USA,45446
+30,William,Williams,william.williams30@example.com,+1-519-655-6294,1110 Cedar St,Chicago,PA,USA,67643
+31,Robert,Smith,robert.smith31@example.com,+1-781-676-4416,2528 Cedar St,San Jose,CA,USA,70621
+32,Robert,Davis,robert.davis32@example.com,+1-652-656-5934,862 Pine St,San Diego,AZ,USA,80235
+33,John,Rodriguez,john.rodriguez33@example.com,+1-399-413-3614,3621 Oak St,New York,CA,USA,86671
+34,Jane,Davis,jane.davis34@example.com,+1-369-505-3028,2709 Main St,New York,IL,USA,70741
+35,Michael,Brown,michael.brown35@example.com,+1-616-275-6612,3804 Oak St,Philadelphia,NY,USA,11471
+36,Robert,Davis,robert.davis36@example.com,+1-882-679-5121,5832 Maple St,Dallas,AZ,USA,85956
+37,James,Brown,james.brown37@example.com,+1-899-459-6369,8479 Pine St,San Diego,AZ,USA,55645
+38,Jane,Davis,jane.davis38@example.com,+1-200-505-5244,7692 Maple St,San Jose,AZ,USA,34117
+39,Lisa,Garcia,lisa.garcia39@example.com,+1-569-966-2718,4190 Main St,Chicago,NY,USA,38722
+40,Linda,Jones,linda.jones40@example.com,+1-605-352-1321,3715 Oak St,Dallas,CA,USA,45301
+41,Sarah,Miller,sarah.miller41@example.com,+1-591-729-9810,6256 Cedar St,San Jose,IL,USA,71481
+42,David,Jones,david.jones42@example.com,+1-760-705-8297,3040 Cedar St,Phoenix,AZ,USA,48144
+43,William,Johnson,william.johnson43@example.com,+1-891-553-5242,6323 Oak St,Dallas,NY,USA,34153
+44,Maria,Jones,maria.jones44@example.com,+1-235-908-8365,5108 Oak St,Houston,IL,USA,99325
+45,Sarah,Johnson,sarah.johnson45@example.com,+1-552-469-2645,6878 Main St,Philadelphia,AZ,USA,36416
+46,Maria,Johnson,maria.johnson46@example.com,+1-418-369-5206,8890 Cedar St,New York,CA,USA,74836
+47,Lisa,Rodriguez,lisa.rodriguez47@example.com,+1-725-903-2333,7386 Main St,Los Angeles,PA,USA,39819
+48,William,Brown,william.brown48@example.com,+1-793-617-7528,4431 Maple St,Dallas,NY,USA,77863
+49,Lisa,Garcia,lisa.garcia49@example.com,+1-356-774-1748,2017 Maple St,San Antonio,AZ,USA,81045
+50,Emily,Davis,emily.davis50@example.com,+1-540-592-5118,2347 Pine St,Phoenix,AZ,USA,47445
+51,William,Williams,william.williams51@example.com,+1-832-916-6193,4240 Cedar St,Houston,CA,USA,14447
+52,William,Johnson,william.johnson52@example.com,+1-769-513-9214,3470 Main St,San Diego,TX,USA,38716
+53,John,Johnson,john.johnson53@example.com,+1-226-402-6016,6149 Maple St,New York,CA,USA,78185
+54,Jane,Jones,jane.jones54@example.com,+1-419-306-2968,7095 Main St,New York,AZ,USA,31214
+55,Lisa,Brown,lisa.brown55@example.com,+1-756-519-1164,6889 Maple St,Houston,IL,USA,24232
+56,Robert,Jones,robert.jones56@example.com,+1-334-297-6888,3048 Oak St,Chicago,IL,USA,91141
+57,Emily,Rodriguez,emily.rodriguez57@example.com,+1-461-717-4777,6899 Main St,San Antonio,NY,USA,93977
+58,John,Johnson,john.johnson58@example.com,+1-700-954-2979,9703 Oak St,Los Angeles,PA,USA,43652
+59,William,Martinez,william.martinez59@example.com,+1-549-381-5899,1187 Oak St,Los Angeles,NY,USA,73980
+60,Emily,Jones,emily.jones60@example.com,+1-893-786-7922,4269 Cedar St,Phoenix,NY,USA,72478
+61,William,Davis,william.davis61@example.com,+1-517-935-2013,9328 Pine St,Houston,IL,USA,99412
+62,Jane,Martinez,jane.martinez62@example.com,+1-934-746-7532,6815 Pine St,San Jose,NY,USA,83749
+63,Maria,Rodriguez,maria.rodriguez63@example.com,+1-328-581-3136,289 Pine St,New York,IL,USA,56222
+64,Maria,Rodriguez,maria.rodriguez64@example.com,+1-565-984-6857,9103 Oak St,San Diego,AZ,USA,91866
+65,Maria,Davis,maria.davis65@example.com,+1-999-542-6972,5500 Oak St,Houston,CA,USA,26066
+66,Emily,Miller,emily.miller66@example.com,+1-898-882-3350,9859 Cedar St,San Jose,AZ,USA,70442
+67,Linda,Miller,linda.miller67@example.com,+1-754-822-4899,9404 Maple St,Los Angeles,AZ,USA,76068
+68,Michael,Williams,michael.williams68@example.com,+1-265-732-9826,9331 Cedar St,Philadelphia,NY,USA,47607
+69,Jane,Garcia,jane.garcia69@example.com,+1-488-642-2877,3736 Cedar St,Phoenix,IL,USA,44948
+70,Sarah,Garcia,sarah.garcia70@example.com,+1-337-246-9868,9081 Oak St,Philadelphia,CA,USA,14954
+71,Emily,Jones,emily.jones71@example.com,+1-912-329-7695,8201 Pine St,Houston,TX,USA,56583
+72,Emily,Miller,emily.miller72@example.com,+1-711-248-8469,2785 Maple St,Houston,PA,USA,52962
+73,Robert,Martinez,robert.martinez73@example.com,+1-373-992-7567,1408 Cedar St,Los Angeles,PA,USA,24292
+74,James,Jones,james.jones74@example.com,+1-286-605-3371,4201 Maple St,New York,IL,USA,72172
+75,Lisa,Rodriguez,lisa.rodriguez75@example.com,+1-514-893-3941,6984 Maple St,San Antonio,IL,USA,55100
+76,Linda,Jones,linda.jones76@example.com,+1-653-891-1900,700 Maple St,Chicago,PA,USA,32611
+77,Maria,Martinez,maria.martinez77@example.com,+1-933-298-1781,3763 Oak St,Chicago,AZ,USA,42952
+78,William,Rodriguez,william.rodriguez78@example.com,+1-353-650-9813,5427 Pine St,San Diego,CA,USA,47044
+79,David,Garcia,david.garcia79@example.com,+1-438-921-8699,2788 Maple St,Los Angeles,PA,USA,52903
+80,Emily,Martinez,emily.martinez80@example.com,+1-405-250-5971,373 Cedar St,Dallas,AZ,USA,68073
+81,Emily,Williams,emily.williams81@example.com,+1-345-665-9121,7791 Main St,Dallas,PA,USA,25811
+82,John,Martinez,john.martinez82@example.com,+1-809-716-1664,889 Cedar St,Philadelphia,NY,USA,87991
+83,Michael,Johnson,michael.johnson83@example.com,+1-201-909-3097,9819 Pine St,New York,PA,USA,54016
+84,James,Martinez,james.martinez84@example.com,+1-543-477-4241,9219 Oak St,San Jose,AZ,USA,79840
+85,John,Miller,john.miller85@example.com,+1-571-686-9077,2158 Oak St,San Antonio,CA,USA,20186
+86,Emily,Williams,emily.williams86@example.com,+1-467-849-8276,3273 Maple St,New York,NY,USA,34328
+87,David,Martinez,david.martinez87@example.com,+1-489-988-3398,8112 Pine St,Chicago,CA,USA,31455
+88,William,Williams,william.williams88@example.com,+1-305-229-2383,657 Pine St,San Diego,IL,USA,62246
+89,James,Garcia,james.garcia89@example.com,+1-489-612-1151,4711 Pine St,Chicago,PA,USA,30732
+90,John,Rodriguez,john.rodriguez90@example.com,+1-296-392-2848,6711 Pine St,Phoenix,AZ,USA,50671
+91,Maria,Garcia,maria.garcia91@example.com,+1-488-566-2676,9447 Main St,Philadelphia,IL,USA,26211
+92,Maria,Johnson,maria.johnson92@example.com,+1-831-790-6802,3731 Pine St,Los Angeles,CA,USA,96274
+93,Maria,Davis,maria.davis93@example.com,+1-263-369-7975,4328 Main St,Chicago,PA,USA,53043
+94,Emily,Martinez,emily.martinez94@example.com,+1-388-429-7004,5730 Pine St,San Diego,NY,USA,94747
+95,David,Jones,david.jones95@example.com,+1-566-941-7074,3499 Cedar St,Dallas,PA,USA,56991
+96,Jane,Martinez,jane.martinez96@example.com,+1-817-523-5166,4254 Maple St,San Diego,AZ,USA,19615
+97,Linda,Johnson,linda.johnson97@example.com,+1-415-548-5087,3836 Oak St,San Jose,CA,USA,42663
+98,Linda,Williams,linda.williams98@example.com,+1-897-594-6952,8001 Main St,Phoenix,TX,USA,20394
+99,Jane,Rodriguez,jane.rodriguez99@example.com,+1-699-499-5698,8523 Main St,Chicago,IL,USA,34731
+100,Jane,Jones,jane.jones100@example.com,+1-376-381-2782,2394 Pine St,Philadelphia,NY,USA,64765
