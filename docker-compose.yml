@@ -1,0 +1,65 @@
+version: '3.8'
+
+services:
+  mysql:
+    image: mysql:8.0
+    container_name: centralized-db-mysql
+    environment:
+      MYSQL_ROOT_PASSWORD: password123
+      MYSQL_DATABASE: centralized_db
+      MYSQL_USER: app_user
+      MYSQL_PASSWORD: app_password
+    ports:
+      - "3306:3306"
+    volumes:
+      - mysql_data:/var/lib/mysql
+      - ./src/database/schema.sql:/docker-entrypoint-initdb.d/init.sql
+    command: --default-authentication-plugin=mysql_native_password
+    restart: unless-stopped
+    networks:
+      - centralized-network
+
+  adminer:
+    image: adminer
+    container_name: centralized-db-adminer
+    ports:
+      - "8080:8080"
+    environment:
+      ADMINER_DEFAULT_SERVER: mysql
+    depends_on:
+      - mysql
+    networks:
+      - centralized-network
+
+  app:
+    build: .
+    container_name: centralized-db-app
+    volumes:
+      - ./data:/app/data
+      - ./logs:/app/logs
+    environment:
+      DB_HOST: mysql
+      DB_PORT: 3306
+      DB_NAME: centralized_db
+      DB_USER: root
+      DB_PASSWORD: password123
+    depends_on:
+      - mysql
+    networks:
+      - centralized-network
+    command: >
+      sh -c "
+      echo 'Waiting for MySQL...' &&
+      sleep 30 &&
+      python src/scripts/setup_database.py &&
+      python src/scripts/data_generator.py all &&
+      echo 'Setup complete!' &&
+      tail -f /dev/null
+      "
+
+volumes:
+  mysql_data:
+
+networks:
+  centralized-network:
+    driver: bridge
