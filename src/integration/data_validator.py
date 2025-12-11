@@ -28,7 +28,7 @@ class DataValidator:
             return False, "Email is empty"
         
         try:
-            validate_email(email)
+            validate_email(email, check_deliverability=False)
             return True, ""
         except EmailNotValidError as e:
             return False, str(e)

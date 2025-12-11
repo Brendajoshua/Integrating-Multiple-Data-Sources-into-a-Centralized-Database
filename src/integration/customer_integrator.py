@@ -8,6 +8,8 @@ import logging
 from typing import Dict, List, Optional, Tuple
 from datetime import datetime
 import uuid
+from pathlib import Path
+from typing import Dict
 from src.utils.database import DatabaseManager
 from src.utils.config import Config
 from src.integration.data_validator import CustomerValidator
