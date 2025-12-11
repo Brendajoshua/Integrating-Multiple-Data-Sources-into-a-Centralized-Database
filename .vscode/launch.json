@@ -1,0 +1,37 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "Setup Database",
+            "type": "python",
+            "request": "launch",
+            "program": "${workspaceFolder}/src/scripts/setup_database.py",
+            "console": "integratedTerminal",
+            "justMyCode": true
+        },
+        {
+            "name": "Run ETL Process",
+            "type": "python",
+            "request": "launch",
+            "program": "${workspaceFolder}/src/scripts/run_etl.py",
+            "console": "integratedTerminal",
+            "args": ["--full-sync"]
+        },
+        {
+            "name": "Generate Reports",
+            "type": "python",
+            "request": "launch",
+            "program": "${workspaceFolder}/src/scripts/generate_reports.py",
+            "console": "integratedTerminal",
+            "args": ["--all"]
+        },
+        {
+            "name": "Python: Current File",
+            "type": "python",
+            "request": "launch",
+            "program": "${file}",
+            "console": "integratedTerminal",
+            "justMyCode": true
+        }
+    ]
+}

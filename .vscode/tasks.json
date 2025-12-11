@@ -1,0 +1,46 @@
+{
+    "version": "2.0.0",
+    "tasks": [
+        {
+            "label": "Start Database",
+            "type": "shell",
+            "command": "docker-compose up -d mysql",
+            "group": "build",
+            "problemMatcher": []
+        },
+        {
+            "label": "Stop Database",
+            "type": "shell",
+            "command": "docker-compose down",
+            "group": "build"
+        },
+        {
+            "label": "Install Dependencies",
+            "type": "shell",
+            "command": "pip install -r requirements.txt",
+            "group": "build"
+        },
+        {
+            "label": "Run Tests",
+            "type": "shell",
+            "command": "pytest tests/ -v",
+            "group": "test",
+            "presentation": {
+                "reveal": "always",
+                "panel": "shared"
+            }
+        },
+        {
+            "label": "Generate Sample Data",
+            "type": "shell",
+            "command": "python src/scripts/data_generator.py --all",
+            "group": "test"
+        },
+        {
+            "label": "Code Quality Check",
+            "type": "shell",
+            "command": "flake8 src/ --count --select=E9,F63,F7,F82 --show-source --statistics",
+            "problemMatcher": []
+        }
+    ]
+}
