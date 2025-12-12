@@ -1,10 +1,5 @@
 # Centralized Database System - Assignment Submission
 
-## Student Information
-- **Name**: [Your Name]
-- **Course**: Systems and Data Integration
-- **Date**: [Submission Date]
-
 ## Project Overview
 This project implements a complete centralized database system that integrates customer and product data from multiple sources, providing a unified platform for data analysis and business intelligence.
 
@@ -28,10 +23,10 @@ This project implements a complete centralized database system that integrates c
 - Integration into unified datasets
 
 ### 3. Required Queries (All Implemented)
-1. ✅ Customer details with products ordered
-2. ✅ Total value of orders per customer
-3. ✅ Filter products by price range
-4. ✅ Identify customers with orders exceeding threshold
+1.  Customer details with products ordered
+2.  Total value of orders per customer
+3.  Filter products by price range
+4.  Identify customers with orders exceeding threshold
 
 ### 4. Additional Features
 - Data quality validation and reporting
@@ -43,15 +38,15 @@ This project implements a complete centralized database system that integrates c
 
 | Requirement | Status | File/Module |
 |------------|--------|-------------|
-| Database Schema Design | ✅ Complete | `etl.py` (Data structures) |
-| Customer Data Integration | ✅ Complete | `etl.py` (Customer pipeline) |
-| Product Data Integration | ✅ Complete | `etl.py` (Product pipeline) |
-| Query 1: Customer-Product Details | ✅ Complete | `queries.py` (query_1) |
-| Query 2: Order Value per Customer | ✅ Complete | `queries.py` (query_2) |
-| Query 3: Products by Price Range | ✅ Complete | `queries.py` (query_3) |
-| Query 4: High-Value Customers | ✅ Complete | `queries.py` (query_4) |
-| Data Validation | ✅ Complete | `validator.py` |
-| Report Generation | ✅ Complete | `reports.py` |
+| Database Schema Design |  Complete | `etl.py` (Data structures) |
+| Customer Data Integration |  Complete | `etl.py` (Customer pipeline) |
+| Product Data Integration |  Complete | `etl.py` (Product pipeline) |
+| Query 1: Customer-Product Details |  Complete | `queries.py` (query_1) |
+| Query 2: Order Value per Customer |  Complete | `queries.py` (query_2) |
+| Query 3: Products by Price Range |  Complete | `queries.py` (query_3) |
+| Query 4: High-Value Customers |  Complete | `queries.py` (query_4) |
+| Data Validation |  Complete | `validator.py` |
+| Report Generation |  Complete | `reports.py` |
 
 ## Sample Execution
 
